@@ -1,0 +1,9 @@
+body { font-family: Arial, sans-serif; max-width: 800px; margin: 30px auto; padding: 0 12px; }
+.summary { display: flex; gap: 24px; margin: 16px 0; font-size: 18px; }
+form { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 16px; }
+input, select, button { padding: 8px; }
+button { cursor: pointer; }
+table { width: 100%; border-collapse: collapse; }
+th, td { border-bottom: 1px solid #ddd; padding: 8px; text-align: left; }
+.income { color: green; }
+.expense { color: crimson; }
